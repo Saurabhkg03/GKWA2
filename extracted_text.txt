@@ -1,0 +1,486 @@
+GK  WEALTH   ADVISOR
+Z
+About 
+US:
+Stock market education is generally categorized into three distinct learning paths: 
+Technical Analysis
+ (for traders), 
+Fundamental Analysis
+ (for long-term investors), and 
+Derivatives & Advanced Strategies
+ (for professional execution).
+GK WEALTH ADVISORZ 
+s is your one-stop platform, where we impart foundational knowledge, offer hands-on experience in live trading, and assist you in developing effective strategies to earn from the stock market.It's a platform where you will learn from experts with over 
+many 
+ decade of experience in their relevant fields. You get a diverse selection of online stock market courses that cater differently to beginners, traders, and investors.
+For beginners, you have a variety of courses, offering a step-by-step journey to simplify complex financial terms and concepts.
+ 
+Transition to intermediate-level courses for hands-on experience, where real-time market tracking, recognizing market trends, and identifying trading opportunities become second nature.
+ 
+At the advanced level courses, engage in live-interactive sessions. Gain insights and master tools and techniques essential for becoming a self-reliant trader. Learning is made simple, just for you.
+“
+TOGETHER 
+,
+WE CAN MAKE 
+INDIVIDUAL TRADER & HELP 
+INDIA 
+TO GROW 
+FINANCIAL
+LY INDEPENDENT:
+Below is a detailed breakdown of the modules in comprehensive stock market courses.
+MODULE I & II: 
+BASIC TO ADVANCED PRICE ACTION PROGRAM
+ 
+Price action trading is the process of observing market price movement to anticipate future price movement. The purpose is to transact in the market to make a profit. As
+ 
+it
+ 
+usespastandcurrent
+ 
+price
+ 
+action
+ 
+to
+ 
+predict
+ 
+market
+ 
+movement, it is a branch of technical analysis.. However, price action trading is increasingly used as an umbrella term that includes analyzing chart patterns, bar patterns, and candlestick patterns.
+ 
+Advanced price action trading involves analyzing raw price movements, market structure, and candlestick patterns
+.
+ rather than lagging indicators, to make high-probability trading decisions. Key strategies include identifying supply/demand imbalances, trading reversals at key levels, and using confluence (multiple factors) for entry
+MODULE 
+ I: PRICE ACTION 
+COURSE 
+(The Foundation)
+:--
+CONTENTS: ----
+Focus: Understanding the language of the market and individual candle structures.
+1. Introduction to Price Action
+What is Price Action and why it works.
+Understanding "Market Microstructure": Buyers vs. Sellers.
+Reading Raw Charts: Removing the noise of lagging indicators.
+2. Candlestick Anatomy & Psychology
+The logic behind Open, High, Low, and Close (OHLC).
+Core Single Patterns:
+ Hammer, Shooting Star, Marubozu, and Doji.
+Dual/Triple Patterns:
+ Bullish/Bearish Engulfing, Piercing Line, Morning & Evening Stars.
+3
+: Intermediate Price Action (Context & Patterns)
+Focus: Combining candles into recognizable shapes to predict short-term direction.
+Chart Patterns (Classical Analysis)
+Reversal Patterns:
+ Double Top/Bottom, Head and Shoulders, Inverse Head and Shoulders.
+Continuation Patterns:
+ Bull/Bear Flags, Pennants, and Rectangles.
+Bilateral Patterns:
+ Ascending, Descending, and Symmetrical Triangles
+4
+. Market Structure & Trend Identification
+The most important skill in price action is identifying the current "environment."
+Dow Theory Basics:
+ Higher Highs/Higher Lows (Uptrend) and Lower Highs/Lower Lows (Downtrend).
+The 4 Market Phases:
+Accumulation (Bottoming)
+Advancing (Uptrend)
+Distribution (Topping)
+Declining (Downtrend)
+Drawing effective Trendlines and Channels.
+5
+. Support and Resistance (S/R)
+Static S/R: Horizontal levels and psychological round numbers.
+Dynamic S/R: Introduction to price-moving averages.
+The "Role Reversal" concept: When Support becomes Resistance and vice-versa.
+6
+. Supply and Demand Zones
+The difference between Support/Resistance and Supply/Demand.
+Identifying "Base" candles and "Explosive" moves.
+Rally-Base-Rally (RBR) and Drop-Base-Drop (DBD) logic.
+7
+ Multi-Timeframe Analysis (MTF)
+Top-down approach: Finding the "Big Picture" on Daily/Weekly charts.
+Using the 15-minute or 5-minute charts for precise entries.
+Aligning the "Story" across different time horizons.
+8
+.EFFECTIVE USE OF VARIOUS BASIC INDICATORS: 
+MOVING AVERAGES---SMA,EMA,VWMA
+,SUPERTREND
+VOLUME
+RSI
+ADX
+MACD
+B
+OLLINGER BAND
+VWAP
+ & VWAP BANDS
+FIBONACCI TOOL
+9
+.
+ EFFECTIVE USE OF VARIOUS ADVANCED INDICATORS
+OUR DESIGNED INDICATORS------NON-LAGGING
+O
+UR DESIGNED HIGH MOMENTUM INDICATORS
+OUR DESIGNED AI—BASED HIGHLY EFFECTIVE INDICATORS
+10
+.EFFECTIVE STRATEGIES FOR LIVE MARKET
+INTRADEY—PRICE ACTION BASED(without indicators)---MINIMUM 10
+SWING &POSITIONAL---price action based
+Lossless Intraday strategies and setups
+( 
+ARTIFICIAL INTELLIGENCE BASED
+ & OTHERS)
+----05
+Risk Management:
+ Position sizing, the 1% Rule, and Risk-to-Reward (R:R) ratios. 
+Trading Psychology:
+ Overcoming FOMO (Fear of Missing Out), Greed, and Revenge Trading. 
+DURATION----
+ MAXIMUM TWO MONTHS
+FEES: ---4999/-RS ONLY
+WHATSUP SUPPORT: TWO MONTHS
+MODULE
+ II : Advanced Price Action (The Institutional Edge)
+Focus: Mastering professional concepts like Liquidity, Volume, and Market Manipulation.
+1. Advanced Market Structure (Break of Structure)
+Identifying 
+Change of Character (CHoCH)
+ vs. 
+Break of Structure (BOS)
+.
+Internal vs. External structure.
+Identifying "Failed Auctions" and Liquidity Sweeps.
+2. Order Blocks and Fair Value Gaps (FVG)
+Finding the "Last Selling Candle before the Buy" (Institutional footprints).
+Understanding Imbalance and Market Inefficiency (Gaps).
+How price returns to "Fill the Gap" before continuing the trend.
+3. Confluence Trading & The "Kill Zones"
+Combining S/R + Fibonacci + Candlestick confirmation.
+Trading Session Dynamics: Opening ranges and mid-day reversals.
+The concept of 
+Liquidity Pools
+: Why stop-losses are hunted before a move.
+4.
+TRADING STRATEGIES AND SETUPS FOR LIVE MARKET
+:
+STRATEGIES:05 (INCLUDING AI BASED)
+EFFECTIVE FINAL SETUPS:02
+5
+. Risk Management & Professional Execution
+The 1% Rule and calculating Position Sizing.
+Calculating Risk-to-Reward (R:R) ratios (Minimum 1:2 or 1:3).
+Trade Management: Moving to Break-Even and Trailing Stop Losses.
+DURATION---- MAXIMUM TWO MONTHS
+FEES: ---4999/-RS ONLY
+WHATSUP SUPPORT: TWO MONTHS
+MODULE III:
+Derivatives: Futures & Options (F&O)
+This course aims to provide comprehensive knowledge of options trading, from basic concepts to advanced strategies. Designed for aspiring traders, it covers practical skills, risk management, and real-world strategies that help develop an effective approach to options trading
+Introduction to Options Trading
+Fundamentals of options, calls, puts, and market roles.
+Market Basics
+Overview of stock markets, participant types, exchanges, and indices.
+Options Valuation & Greeks
+Pricing models and Greeks: Delta, Gamma, Theta, Vega, and Rho.
+Options Strategies
+Beginner to Advanced strategies (Covered Calls, Protective Puts, Spreads, Straddles, Iron Condors, etc.).
+Technical Analysis for Options
+Charting, support/resistance, RSI, MACD, Bollinger Bands, and volume interpretation.
+Risk Management and Position Sizing
+Setting stop-loss levels, risk-reward ratios, and portfolio management.
+Advanced Options Topics
+Options on futures, index options, and volatility trading.
+Trading Psychology
+Emotional discipline, creating and adhering to trading plans.
+Open Interest (OI):
+ Interpreting OI data for market direction.
+10.
+EFFECTIVE STRATEGIES FOR LIVE MARKET
+Lossless Intraday strategies 
+FOR OPTIONS:02
+Lossless Intraday strategies 
+FOR FUTURES:02
+COMPLETE 
+setups
+( 
+ARTIFICIAL INTELLIGENCE BASED
+ & OTHERS)
+----0
+2
+Risk Management & Professional Execution
+The 1% Rule and calculating Position Sizing.
+Calculating Risk-to-Reward (R:R) ratios (Minimum 1:2 or 1:3).
+Trade Management: Moving to Break-Even and Trailing Stop Losses
+DURATION----
+ MAXIMUM ONE MONTH
+FEES: ---6999/-RS ONLY
+WHATSUP SUPPORT: ONE MONTH
+MODUL
+E I
+V
+: 
+ 
+Swing Trading Course
+:
+ 
+This course is ideal for individuals looking to gain in-depth knowledge and skills in swing trading and to apply effective strategies in real-world trading scenarios. 
+This comprehensive Swing Trading course is designed for individuals looking to understand and master swing trading techniques, technical analysis, and market behavior.
+ 
+Below is a detailed syllabus for 
+this course.
+1: Introduction to Swing Trading
+Importance of Technical Analysis
+Understanding Market Behavior
+Identifying Trends
+Advantages 
+& 
+Suitability of Swing Trading
+2: Sector and Industry Analysis
+Understanding Sector and Industry Analysis
+Importance of Sector Rotation
+Identifying Opportunities in Sector Performance
+Indices and Indexes
+ 3: Resources and Websites for Data Checking
+Essential Online Resources: NSE & BSE Websites, 
+Chartink, MarketSmith, Trendlyne
+4: Technical Analysis (TA) Setups for Swing Trading
+Technical Analysis Setups
+ conventionals
+Our advance Institutional setups for maximum success
+Creating Effective Trading Plans
+ 5: Impact of News and Economic Factors
+Effect of News on Swing Trading
+Market Sentiment, Earnings Reports, and Economic Indicators
+MODULE V: 
+ 
+Volume Profile Course
+ 
+is an advanced technical analysis program that shifts focus from "When" price moved to "At what price" the most trading activity occurred. This is a critical tool for identifying institutional footprints and "fair value" zones. 
+Below is a detailed syllabus for a comprehensive Volume Profile course
+1: Foundations of Volume-at-Price
+The Logic:
+ Why volume by price is more accurate than volume by time.
+Auction Market Theory:
+ Understanding how the market seeks balance (Value) and imbalance (Trends).
+Terminology Mastery:
+POC (Point of Control):
+ The price level with the highest traded volume (the "Magnet"). 
+VA (Value Area):
+ The range where 70% of the volume was traded.
+VAH/VAL:
+ Value Area High and Low boundaries. 
+HVN (High Volume Node):
+ Peaks indicating price acceptance and strong support/resistance. 
+LVN (Low Volume Node):
+ Valleys indicating price rejection where the market moves quickly.
+2: Profile Types & Charting Tools
+Session Volume Profile:
+ Analyzing volume for a single trading day (Essential for Intraday). 
+Visible Range (VPVR):
+ Analyzing volume for all candles currently on your screen.
+Fixed/Anchored Range:
+ Drawing a profile manually from a specific swing high, low, or news event. 
+Composite Profiles:
+ Combining multiple days to find long-term "Big Money" levels. 
+3: Profile Shapes & Market Context
+D-Shape Profile:
+ Indicates a balanced market (Sideways/Range-bound). 
+P-Shape Profile:
+ Indicates a "Short Squeezing" or aggressive upward move followed by balance at the top.
+b-Shape Profile:
+ Indicates long liquidation or aggressive downward move followed by balance at the bottom. 
+Thin/Bimodal Profile:
+ Indicates a fast-trending market with two distinct value areas.
+4: Professional Trading Strategies
+The POC Bounce:
+ Using the Point of Control as a high-probability reversal zone. 
+Value Area Rotations:
+ Trading the move from VAL to VAH (and vice versa) when the market is ranging. 
+LVN Breakouts:
+ Identifying "Vacuum" zones where price will likely "fly" through due to a lack of liquidity. 
+The "Failed Auction" Setup:
+ Spotting when price breaks out of the Value Area but fails, leading to a massive reversal. 
+5: Integration & Execution
+Multi-Timeframe Analysis:
+ Aligning daily HVNs with 5-minute execution.
+Confluence Trading:
+ Combining Volume Profile with VWAP (Volume Weighted Average Price) and Price Action.
+Risk Management:
+ Placing stop-losses behind "High Volume Shelves" to ensure they are protected by institutional orders.
+Order Flow Confirmation:
+ Using Footprint charts or Time & Sales to confirm entries at POC levels. 
+6:
+ 
+EFFECTIVE STRATEGIES FOR LIVE MARKET
+Lossless Intraday strategies 
+COMPLETE 
+setups
+( 
+ARTIFICIAL INTELLIGENCE BASED
+ & OTHERS)
+----0
+2
+7.
+Risk Management & Professional Execution
+The 1% Rule and calculating Position Sizing.
+Calculating Risk-to-Reward (R:R) ratios (Minimum 1:2 or 1:3).
+Trade Management: Moving to Break-Even and Trailing Stop Losses
+DURATION----
+ MAXIMUM ONE MONTH
+FEES: ---6999/-RS ONLY
+WHATSUP SUPPORT: ONE MONTH
+MODULE 
+VI:
+ 
+Gann Time Cycle 
+Trading 
+Course
+.
+Our 
+Gann Time Cycle Course introduces a powerful trading methodology known as Gann Theory, developed by the legendary trader WILLIAM DELBERT GANN. Renowned for mastering the art of stock market forecasting, Gann utilised innovative techniques such as time cycle analysis, geometry rooted in natural laws, and astronomical mathematics.He firmly believed that successful trading required skilfully integrating the X-axis (Time) and Y-axis (Price) to predict market movements accurately.
+Key Topics Covered in Gann Time Cycle Courses
+1.
+Time & Price Squaring:
+ Methods for aligning time units with price levels, including the Square of 9, Square of 144, 
+etc
+2.
+Fundamental Time Cycles:
+ Analysis of major cycles such as 10-year, 7-year, 5-year, and 1-year cycles
+3.
+Short-Term and Minor Cycles:
+ Counting trading days, weeks, or calendar days from major highs/lows to identify reversal 
+4.
+Geometrical & Natural Angles:
+ Using Gann angles to map time-price equilibrium, focusing on angles
+5.
+Seasonal & Planetary Cycles:
+ Applying Equinox and Solstice dates, planetary movements, and longitude conversions to predict trend changes.
+6.
+Practical Application:
+ Case studies on applying these techniques for swing and intraday trading to predict reversals
+,such as…..
+Master Candle Strategy
+Expiry Special Strategy
+No-Loss Strategy
+Forex Trading Strategy
+Crypto Trading Strategy
+Time Cycles
+360° Key Dates
+Gann Dates & Astro Dates
+Gann Pro Technique
+Moon Cycles
+Planetary Cycles
+DURATION---- MAXIMUM 
+TWO
+ MONTH
+S
+FEES: ---
+14999
+/-RS ONLY
+WHATSUP SUPPORT:
+TWO
+ MONTH
+MODULE 
+V
+I
+I
+:
+ ORDER FLOW TRADING COURSE
+.
+Order Flow Analysis is the "microscope" of trading. While Price Action shows you what happened, and Volume Profile shows you where it happened, Order Flow shows you the 
+actual buy and sell orders
+ hitting the exchange in real-time.
+Below is a detailed curriculum for a professional 
+Order Flow Trading Course
+.
+1: Foundations of Order Flow
+The Mechanics of the Exchange:
+ Understanding the Limit Order Book (LOB) and the Matching Engine.
+Market Orders vs. Limit Orders:
+ Who provides liquidity and who consumes it (Aggressors vs. Passives).
+Slippage and Spread:
+ Why price moves and how "Market Impact" works.
+Data Types:
+ Level 1 (Top of book) vs. Level 2 (Market Depth) vs. Level 3 (Total transparency).
+2: Footprint Charts (The Execution Core)
+Introduction to Footprint:
+ Bid/Ask Volumetric bars.
+Imbalance Analysis:
+ Identifying "Stacked Imbalances" where aggressive buyers or sellers overwhelm the other side.
+Delta:
+ Calculating the net difference between market buy and sell orders.
+Point of Control (POC) in Footprint:
+ Identifying the exact price where the most aggressive trading occurred within a single candle.
+3: The Depth of Market (DOM) & Price Ladder
+Reading the Ladder:
+ Tracking "Spoofing" (fake orders) and "Layering."
+Absorption:
+ Spotting when a large limit order "absorbs" all market selling, leading to a reversal.
+Iceberg Orders:
+ Detecting hidden institutional orders that aren't fully visible on the surface.
+Flipping:
+ Identifying when a participant quickly cancels a buy order to place a sell order.
+4: Order Flow Indicators & Tools
+Cumulative Delta:
+ Tracking the total buying/selling pressure throughout the day to find "Divergences."
+VWAP (Volume Weighted Average Price):
+ The institutional benchmark for "fair price."
+Time & Sales (The Tape):
+ Learning to read the speed and size of individual transactions.
+Heatmaps (Bookmap/Liquidity Maps):
+ Visualizing where large limit orders are sitting in the market before price reaches them.
+5: Specialized Trading Setups
+The Delta Divergence:
+ When price makes a new high but Cumulative Delta is falling (a sign of exhaustion).
+Zero Print/Unfinished Auctions:
+ Identifying prices where the auction didn't complete, suggesting price must return there.
+Trapped Traders:
+ Spotting high-volume imbalances at the ends of candle wicks where traders are "stuck" on the wrong side.
+Stop Runs:
+ Identifying the "flush" of liquidity before a major reversal.
+6: Risk Management & Software Setup
+Software Selection:
+ Configuring platforms like 
+NinjaTrader
+, 
+Sierra Chart
+, 
+QuantTower
+, or 
+GoCharting
+.
+Data Feeds:
+ The importance of Tick-by-Tick data (Rithmic, CQG, or TrueData for Indian markets).
+Trade Management:
+ Using order flow to exit trades early when you see "absorption" against your position.
+6:
+ 
+EFFECTIVE STRATEGIES FOR LIVE MARKET
+Lossless Intraday strategies 
+COMPLETE 
+setups
+( 
+ARTIFICIAL INTELLIGENCE BASED
+ & OTHERS)
+----0
+2
+7.
+Risk Management & Professional Execution
+The 1% Rule and calculating Position Sizing.
+Calculating Risk-to-Reward (R:R) ratios (Minimum 1:2 or 1:3).
+Trade Management: Moving to Break-Even and Trailing Stop Losses
+DURATION----
+ MAXIMUM ONE MONTH
+FEES: ---6999/-RS ONLY
+WHATSUP SUPPORT: ONE MONTH
+MODULE VIII: OUR INTRADET INDICATORS & SETUPS
+:
+GKWA-I SETUP
+GKWA-II SETUP
+GKWA—OPTION SETUP
+GKWA—EQUITY INTRADEY SETUP
+FOR DETAILS CONTACT:  7276434614 (M)
+WHATSUP:7666706764
